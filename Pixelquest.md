@@ -1,6 +1,3 @@
-# Pixelquest
-## As of Wed 2 Dec 2026 19:34
-
 ## Technical stuff
 Pixelquest is a fun text jrpg style game which is based off Dragon Quest games. It is rendered completely in the terminal so it is compatible with most macs or linux devices. Other operating systems may not support tty or termios, as they are only used on Unix devices such as macs or linux computers.
 
